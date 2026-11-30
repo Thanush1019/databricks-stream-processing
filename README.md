@@ -7,7 +7,7 @@ This project demonstrates an end-to-end real-time data engineering pipeline usin
 The goal is to build a scalable streaming pipeline that ingests real-time data, processes it through a Medallion Architecture (Bronze, Silver, and Gold), and provides insights through interactive dashboards.
 
 The pipeline is designed so that when new IoT events are generated and published to Azure Event Hubs, the data can be processed and reflected in the dashboard with minimal delay.
-
+   
 ⸻
 
 🏗️ Architecture
