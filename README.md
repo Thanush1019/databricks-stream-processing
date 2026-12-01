@@ -1,6 +1,6 @@
 Azure IoT Real-Time Streaming Data Pipeline
 
-📌 Project Overview
+📌 Project Overview 
 
 This project demonstrates an end-to-end real-time data engineering pipeline using Microsoft Azure and Azure Databricks. It simulates IoT device data being streamed into Azure Event Hubs, processed through Databricks using PySpark Structured Streaming, and transformed into business-ready data for visualization in Power BI.
 
